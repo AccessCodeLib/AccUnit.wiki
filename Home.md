@@ -1,4 +1,3 @@
-# AccUnit
 **AccUnit - Test your VBA/Access code**
 
 For more informations see https://accunit.access-codelib.net/
