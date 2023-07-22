@@ -1,6 +1,3 @@
-## Build a simple unit test
-
-### Create manually
 1. Create a new class module
 2. Mark the class as a test class with the comment text `'AccUnit:Test`
 3. A public sub in this class is passed as a test
