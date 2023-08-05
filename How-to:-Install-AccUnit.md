@@ -6,5 +6,8 @@
 5. (optional but recommended) Set reference to AccUnit.tlb
 6. Insert AccUnit factory module in your application
 
-
 Video: [Installation steps](https://accunit.access-codelib.net/videos/install/AccUnitLoader_Install.mp4)
+
+### Requirements
+* The folder `%appdata%\Microsoft\AddIns` must be set as a trusted location
+
