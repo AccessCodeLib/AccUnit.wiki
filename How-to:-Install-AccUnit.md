@@ -5,3 +5,6 @@
 4. Open the add-in and extract AccUnit dll files (button "Export dll files from add-in")
 5. (optional but recommended) Set reference to AccUnit.tlb
 6. Insert AccUnit factory module in your application
+
+
+Video: [Installation steps](https://accunit.access-codelib.net/videos/install/AccUnitLoader_Install.mp4)
