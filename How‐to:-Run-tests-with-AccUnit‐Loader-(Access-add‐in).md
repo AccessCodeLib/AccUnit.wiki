@@ -28,9 +28,9 @@ In both variants, all tests (public methods) of the respective test class (TestF
 * `TestSuite.<Any Add Methode>.Filter(<FilterTags>).Run`
 
    #### Tag-Einstellung im Code
-   * for the test class (TestFixture): `'AccUnit:TestClass:Tags("Tag name")`
+   * for the test class (TestFixture): `'AccUnit:TestClass:Tags("Tag name", "Tag2")`
    * for a test: `'AccUnit:Tags("Tag name")`
-   * for a row test line: `'AccUnit:Row(<parameters>).Tags("Tag name")`
+   * for a row test line: `'AccUnit:Row(<parameters>).Tags("Tag name", "Tag2", "Tag3")`
 
    #### Examples
    * `TestSuite.AddByClassName("SqlToolsTests").Filter("Null as argument").Run`
