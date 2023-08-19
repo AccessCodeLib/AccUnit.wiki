@@ -1,4 +1,4 @@
-After the AccUnit Factory module with AccUnitLoader (Access add-in) has been inserted into the application under test, different variants can be used to start the tests by calling `TestSuite`.
+After the AccUnit Factory module with AccUnitLoader (Access add-in) has been inserted into the application under test, different variants can be used to start the tests by calling `TestSuite` inside immediate window or VBA code.
 
 ## Run all tests
 * `TestSuite.AddFromVBProject.Run`
