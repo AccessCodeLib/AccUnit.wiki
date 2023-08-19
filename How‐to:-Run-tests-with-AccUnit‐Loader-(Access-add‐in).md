@@ -27,7 +27,7 @@ In both variants, all tests (public methods) of the respective test class (TestF
 ### Filter by tag
 * `TestSuite.<Any Add Methode>.Filter(<FilterTags>).Run`
 
-   #### Tag-Einstellung im Code
+   #### Tag configuration in code
    * for the test class (TestFixture): `'AccUnit:TestClass:Tags("Tag name", "Tag2")`
    * for a test: `'AccUnit:Tags("Tag name")`
    * for a row test line: `'AccUnit:Row(<parameters>).Tags("Tag name", "Tag2", "Tag3")`
