@@ -40,4 +40,4 @@ In both variants, all tests (public methods) of the respective test class (TestF
    * `TestSuite.AddByClassName("SqlToolsTests").Filter("Tag1,Tag2").Run`
    * `TestSuite.AddByClassName("SqlToolsTests").Filter(Array("Tag1", "Tag2")).Run`
 
-   Tests containing tag1 **and** tag2 are executed.
+     Tests containing tag1 **and** tag2 are executed.
