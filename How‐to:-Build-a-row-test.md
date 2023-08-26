@@ -17,8 +17,8 @@ Public Sub Teardown()
 '
 End Sub
 
-'AccUnit:Row(1, #1/1/2023#) ' 1 = vbSunday
-'AccUnit:Row(2, #1/1/2024#) ' 2 = vbMonday
+'AccUnit:Row(vbSunday, #1/1/2023#)
+'AccUnit:Row(vbMonday, #1/1/2024#)
 Public Sub MyFirstTest(ByVal Expected As VbDayOfWeek, ByVal DateToCheck As Date)
 
    Dim Actual As VbDayOfWeek
