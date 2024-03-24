@@ -41,3 +41,14 @@ In both variants, all tests (public methods) of the respective test class (TestF
    * `TestSuite.AddByClassName("SqlToolsTests").Filter(Array("Tag1", "Tag2")).Run`
 
      Tests containing Tag1 <u>and</u> Tag2 are executed.
+
+### CI/VCS support
+Start automated test run with AutomatedTestRun / AutomatedTestRunVCS
+* Function AutomatedTestRun 
+   * Call via Application.Run: `ReturnValue = Application.Run("{insert Add-in folder path here}\AccUnitLoader.AutomatedTestRun")`
+   * Returns True if all tests success (or ignored) 
+   * Returns Falls if one or more tests failed
+* Function AutomatedTestRunVCS (optimizes for msaccess-vcs add-in)
+   * Call via Application.Run: `ReturnValue = Application.Run("{insert Add-in folder path here}\AccUnitLoader.AutomatedTestRunVCS")`
+   * Returns True if all tests success (or ignored) 
+   * Returns a string like "Alert: 3 of 45 tests failed"
