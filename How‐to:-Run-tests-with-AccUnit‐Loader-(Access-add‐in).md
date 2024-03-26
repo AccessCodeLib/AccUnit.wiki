@@ -50,5 +50,6 @@ Start automated test run with AutomatedTestRun / AutomatedTestRunVCS
    * Returns Falls if one or more tests failed
 * Function AutomatedTestRunVCS (optimizes for msaccess-vcs add-in)
    * Call via Application.Run: `ReturnValue = Application.Run("{insert Add-in folder path here}\AccUnitLoader.AutomatedTestRunVCS")`
-   * Returns True if all tests success (or ignored) 
-   * Returns a string like "Alert: 3 of 45 tests failed"
+   * Returns a string like "Success: 5 tests passed" or "Success: 1 of 5 tests ignored"
+   * Returns a string like "Failed: 3 of 45 tests failed"
+   * Output test results into VCS log file
