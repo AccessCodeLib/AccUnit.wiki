@@ -1,5 +1,5 @@
 1. Create a new class module
-2. Mark the class as a test class with the comment text `'AccUnit:Test`
+2. Mark the class as a test class with the comment text `'AccUnit:TestClass`
 3. A public sub in this class is passed as a test
 4. The public sub Setup can be used as test preparation. This is called before each test.
 5. Public sub Teardown is run after each test.
