@@ -20,4 +20,6 @@ Video: [Installation steps](https://accunit.access-codelib.net/videos/install/Ac
 
 ## Requirements
 * The folder `%appdata%\Microsoft\AddIns` must be set as a trusted location
+* Start AccUnit TestSuite from immediate window requires .NET Framework 3.5
+* AccUnit VBE Add-In requires .NET Framework 4.8
 
